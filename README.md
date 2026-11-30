@@ -1,0 +1,213 @@
+# 🛒 Olist Customer Analytics
+
+<p align="center">
+  **Exploring customer behaviour, sales performance, and churn in Brazilian e-commerce**
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-Data%20Analysis-blue?style=for-the-badge&logo=microsoftsqlserver" />
+  <img src="https://img.shields.io/badge/Python-Pandas%20%7C%20NumPy-yellow?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboards-orange?style=for-the-badge&logo=powerbi" />
+</p>
+
+---
+
+## 📌 About the Project
+
+This project explores the **Brazilian Olist e-commerce dataset** to understand how customers shop, how products perform, and what customer purchasing behaviour reveals about retention and churn.
+
+I used SQL for business analysis, Python for customer-level data analysis, and Power BI to present the results through interactive dashboards.
+
+## 📑 Table of Contents
+
+- [Project Overview](#-project-overview)
+- [Tools Used](#-tools-used)
+- [Project Workflow](#-project-workflow)
+- [Power BI Dashboards](#-power-bi-dashboards)
+- [Key Analysis](#-key-analysis)
+- [Project Structure](#-project-structure)
+- [Dataset](#-dataset)
+- [How to Run](#-how-to-run)
+- [What I Learned](#-what-i-learned)
+
+---
+
+## 🎯 Project Overview
+
+The analysis focuses on four main areas:
+
+- **Customer Behaviour:** Purchasing patterns, spending, and customer activity.
+- **Sales Performance:** Revenue, order values, and product category performance.
+- **Customer Retention:** Customer segmentation and churn analysis.
+- **Customer Experience:** Delivery performance and customer review ratings.
+
+## 🛠️ Tools Used
+
+| Tool | Purpose |
+|---|---|
+| SQL Server | Data exploration, joins, aggregations, and business queries |
+| Python | Data cleaning and customer-level analysis |
+| Pandas & NumPy | Data manipulation and calculations |
+| Power BI | Interactive dashboards and visualizations |
+| Git & GitHub | Project management and version control |
+
+---
+
+## 🔄 Project Workflow
+
+### 1. SQL Analysis
+
+Created a database containing nine tables and explored business performance using SQL queries.
+
+Some of the questions investigated:
+
+- How many orders does each customer have?
+- Which customers generate the most revenue?
+- What is the average delivery time?
+- Which product category generates the highest revenue?
+- Which sellers have the highest order volume and revenue?
+- How do payment methods compare in terms of average order value?
+- What is the average product rating across categories?
+- How much time passes between a customer's first and last purchase?
+
+**SQL concepts used:**
+`JOINs` · `GROUP BY` · `Aggregate Functions` · `Subqueries` · `DATEDIFF` · `ORDER BY`
+
+### 2. Python Analysis
+
+Used Pandas and NumPy to perform further analysis and prepare customer-level datasets.
+
+- Explored all nine dataset files.
+- Checked missing values and duplicate records.
+- Filtered delivered orders and combined relevant tables.
+- Calculated customer metrics:
+  - Total orders
+  - Total spending
+  - Average order value
+  - Recency
+  - Purchase days
+- Analysed delivery times and customer reviews.
+- Examined product category performance.
+- Created customer segments.
+- Identified different customer churn categories.
+- Exported processed datasets for further analysis.
+
+### 3. Power BI Visualization
+
+Built four dashboard pages to explore the results interactively.
+
+---
+
+## 📊 Power BI Dashboards
+
+### 1. Overview Dashboard
+
+*An overview of sales and customer performance.*
+
+![Overview Dashboard](Screenshots/Overview.png)
+
+### 2. Churn Analysis
+
+*Exploring customer activity, retention, and churn categories.*
+
+![Churn Dashboard](Screenshots/Churn.png)
+
+### 3. Customer Experience
+
+*Analysing delivery performance and customer review ratings.*
+
+![Customer Experience Dashboard](Screenshots/Customer-Experience.png)
+
+### 4. Products & Payments
+
+*Exploring product category performance and payment patterns.*
+
+![Products and Payments Dashboard](Screenshots/Products-Payments.png)
+
+---
+
+## 🔍 Key Analysis Areas
+
+| Business Area | Analysis |
+|---|---|
+| Customer Analysis | Orders, spending, and purchasing activity |
+| Sales Analysis | Revenue and average order value |
+| Segmentation | Customer groups based on purchasing behaviour |
+| Churn Analysis | Recency and repeat purchasing patterns |
+| Product Analysis | Category revenue, items sold, and ratings |
+| Delivery Analysis | Average delivery time |
+| Payment Analysis | Payment types and order values |
+| Seller Analysis | Seller order volume and revenue |
+
+---
+
+## 📁 Project Structure
+
+```text
+Olist-Customer-Analytics/
+│
+├── SQL/
+│   └── Data Analytics Project 1.sql
+│
+├── Python/
+│   └── Pandas Data Analytics Project.py
+│
+├── PowerBI/
+│   └── Power BI Dashboard.pbix
+│
+├── Screenshots/
+│   ├── Overview.png
+│   ├── Churn.png
+│   ├── Customer-Experience.png
+│   └── Products-Payments.png
+│
+├── Data/                 # Local dataset files
+│
+├── .gitignore
+└── README.md
+```
+
+## 📦 Dataset
+
+**Brazilian E-Commerce Public Dataset by Olist**
+
+The dataset contains information about:
+
+- Customers and orders
+- Products and sellers
+- Payments and order items
+- Customer reviews
+- Geolocation
+
+The raw dataset files are not included in this repository. Download the original dataset from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and place the required CSV files inside the `Data` folder.
+
+## ⚙️ How to Run
+
+1. Clone this repository.
+2. Download the Olist dataset and place the CSV files in the `Data` folder.
+3. Open the SQL script in SQL Server Management Studio and execute the queries.
+4. Install the required Python libraries:
+
+   ```bash
+   pip install pandas numpy
+   ```
+
+5. Run the Python analysis script.
+6. Open the Power BI file to explore the dashboards.
+
+## 📚 What I Learned
+
+Working on this project helped me gain practical experience in:
+
+- Querying relational databases using SQL.
+- Cleaning and analysing real-world datasets with Python.
+- Calculating customer-level metrics and creating segments.
+- Exploring customer retention and churn.
+- Building interactive dashboards in Power BI.
+- Presenting data analysis in a structured way.
+
+---
+
+<p align="center">
+  **Built as a hands-on data analytics portfolio project.**
+</p>
