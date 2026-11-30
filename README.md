@@ -104,7 +104,7 @@ Built four dashboard pages to explore the results interactively.
 
 *An overview of sales and customer performance.*
 
-![Overview Dashboard](Screenshots/Overview.png)
+![Overview Dashboard](Screenshots/overview.png)
 
 ### 2. Churn Analysis
 
@@ -122,7 +122,7 @@ Built four dashboard pages to explore the results interactively.
 
 *Exploring product category performance and payment patterns.*
 
-![Products and Payments](Screenshots/Payment%20and%20Product.png)
+![Products and Payments](Screenshots/Payment%20and%20Produts.png)
 
 
 
