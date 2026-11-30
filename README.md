@@ -122,7 +122,7 @@ Built four dashboard pages to explore the results interactively.
 
 *Exploring product category performance and payment patterns.*
 
-![Products and Payments](Screenshots/Payment%20and%20Produts.png)
+![Products and Payments](Screenshots/Payments%20and%20Produts.png)
 
 
 
