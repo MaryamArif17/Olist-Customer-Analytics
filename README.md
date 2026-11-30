@@ -115,14 +115,16 @@ Built four dashboard pages to explore the results interactively.
 ### 3. Customer Experience
 
 *Analysing delivery performance and customer review ratings.*
+![Customer Experience](Screenshots/Experience.png)
 
-![Customer Experience Dashboard](Screenshots/Customer-Experience.png)
 
 ### 4. Products & Payments
 
 *Exploring product category performance and payment patterns.*
 
-![Products and Payments Dashboard](Screenshots/Products-Payments.png)
+![Products and Payments](Screenshots/Payment%20and%20Product.png)
+
+
 
 ---
 
