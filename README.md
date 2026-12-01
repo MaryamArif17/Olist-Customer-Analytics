@@ -176,29 +176,46 @@ Olist-Customer-Analytics/
 
 ---
 
-## 📦 Dataset
-
-**Brazilian E-Commerce Public Dataset by Olist**
-
-The dataset contains information about customers, orders, products, sellers, payments, and reviews.
-
-
-
 
 ## 📦 Dataset
 
 **Brazilian E-Commerce Public Dataset by Olist**
 
-The dataset contains information about:
+This project uses the Brazilian E-Commerce Public Dataset by Olist, a real-world dataset containing approximately 100,000 orders placed between 2016 and 2018.
 
-- Customers and orders
-- Products and sellers
-- Payments and order items
-- Customer reviews
-- Geolocation
+The dataset provides information about customers, orders, products, sellers, payments, deliveries, and customer reviews.
 
-The raw dataset files are not included in this repository. Download the original dataset from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and place the required CSV files inside the `Data` folder.
+🔗 **[Download the Original Dataset from Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)**
 
+### Dataset Files
+
+The analysis uses the following nine CSV files:
+
+| File Name | Description |
+|---|---|
+| `olist_customers_dataset.csv` | Customer information and location |
+| `olist_geolocation_dataset.csv` | Geographical coordinates and zip codes |
+| `olist_order_items_dataset.csv` | Products purchased, prices, freight, and sellers |
+| `olist_order_payments_dataset.csv` | Payment methods and payment values |
+| `olist_order_reviews_dataset.csv` | Customer review scores and comments |
+| `olist_orders_dataset.csv` | Order status and important order dates |
+| `olist_products_dataset.csv` | Product details and categories |
+| `olist_sellers_dataset.csv` | Seller information and location |
+| `product_category_name_translation.csv` | Portuguese-to-English product category translations |
+
+### Dataset Setup
+
+The original CSV files are not included in this repository.
+
+To run the Python analysis:
+
+1. Open the Kaggle dataset link above.
+2. Download the dataset and extract the ZIP file.
+3. Create a folder named `Data` in the project directory.
+4. Place all nine CSV files inside the `Data` folder.
+5. Run the Python script from the `Python` folder.
+
+The processed analysis files are provided separately in the `Processed_Data` folder.
 ## ⚙️ How to Run
 
 1. Clone this repository.
