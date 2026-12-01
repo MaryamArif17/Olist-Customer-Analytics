@@ -143,31 +143,32 @@ Built four dashboard pages to explore the results interactively.
 
 ---
 
-## 📁 Project Structure
 
-```text
 Olist-Customer-Analytics/
-│
-├── SQL/
-│   └── Data Analytics Project 1.sql
 │
 ├── Python/
 │   └── Pandas Data Analytics Project.py
 │
+├── SQL/
+│   └── Data Analytics Project 1.sql
+│
 ├── PowerBI/
-│   └── Power BI Dashboard.pbix
+│   └── Olist Customer Analytics.pbix
 │
 ├── Screenshots/
-│   ├── Overview.png
+│   ├── overview.png
 │   ├── Churn.png
-│   ├── Customer-Experience.png
-│   └── Products-Payments.png
+│   ├── Experience.png
+│   └── Payments and Products.png
 │
-├── Data/                 # Local dataset files
+├── Processed_Data/
+│   ├── category_analysis.csv
+│   ├── Project_CustomerData.csv
+│   └── Project_SegmentSummary.csv
 │
 ├── .gitignore
 └── README.md
-```
+
 
 ## 📦 Dataset
 
