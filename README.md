@@ -146,10 +146,11 @@ Built four dashboard pages to explore the results interactively.
 ## 📁 Project Structure
 
 ```text
+
 Olist-Customer-Analytics/
 │
 ├── PowerBI/
-│   └── Customer Data Analytic Project.pbix
+│   └── Your-PowerBI-File.pbix
 │
 ├── Processed_Data/
 │   ├── category_analysis.csv
@@ -168,8 +169,9 @@ Olist-Customer-Analytics/
 │   ├── Experience.png
 │   └── Payments and Products.png
 │
+├── .gitignore
 └── README.md
-```
+
 
 
 ## 📦 Dataset
