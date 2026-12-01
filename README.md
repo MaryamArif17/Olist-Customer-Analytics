@@ -170,9 +170,18 @@ Olist-Customer-Analytics/
 │   └── Payments and Products.png
 │
 ├── .gitignore
+|
 └── README.md
+```
 
 ---
+
+## 📦 Dataset
+
+**Brazilian E-Commerce Public Dataset by Olist**
+
+The dataset contains information about customers, orders, products, sellers, payments, and reviews.
+
 
 
 
