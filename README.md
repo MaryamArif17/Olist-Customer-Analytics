@@ -216,6 +216,17 @@ To run the Python analysis:
 5. Run the Python script from the `Python` folder.
 
 The processed analysis files are provided separately in the `Processed_Data` folder.
+
+### Dataset Attribution
+
+The dataset used in this project was originally provided by Olist.
+
+- **Dataset:** Brazilian E-Commerce Public Dataset by Olist
+- **Provider:** Olist
+- **Source:** [Kaggle – Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- **License:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+This dataset is used for educational and analytical purposes. All rights to the original dataset belong to their respective owners.
 ## ⚙️ How to Run
 
 1. Clone this repository.
